@@ -16,12 +16,21 @@ Each submission page explains the problem, implementation, data, execution path 
 
 ## Primary references
 
-- **Project source.** Shengyao Zhuang, Honglei Zhuang, Bevan Koopman, and Guido Zuccon (SIGIR 2024). This paper introduces setwise prompting and provides the comparison framework used for the project's pointwise, pairwise, listwise, and setwise methods. [*A Setwise Approach for Effective and Highly Efficient Zero-shot Ranking with Large Language Models*](https://doi.org/10.1145/3626772.3657813) · [Archived preprint version](https://arxiv.org/abs/2310.09497v2).
-- **Pointwise yes/no scoring.** Nogueira et al. (Findings of EMNLP 2020) provide the sequence-to-sequence precedent for casting passage relevance as a two-label prediction. [*Document Ranking with a Pretrained Sequence-to-Sequence Model*](https://aclanthology.org/2020.findings-emnlp.63/).
-- **Pointwise query likelihood.** Shengyao Zhuang et al. (Findings of EMNLP 2023) describe ranking passages by the likelihood of generating the query from each candidate. [*Open-source Large Language Models are Strong Zero-shot Query Likelihood Models for Document Ranking*](https://aclanthology.org/2023.findings-emnlp.590/).
-- **Pairwise prompting.** Qin et al. (Findings of NAACL 2024) describe prompting a model to choose which of two passages is more relevant to a query. [*Large Language Models are Effective Text Rankers with Pairwise Ranking Prompting*](https://aclanthology.org/2024.findings-naacl.97/).
-- **Listwise prompting.** Sun et al. (EMNLP 2023) describe generating a relevance-ordered permutation of passage identifiers. [*Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents*](https://aclanthology.org/2023.emnlp-main.923/).
-- **Evaluation benchmark.** Thakur et al. (NeurIPS Datasets and Benchmarks 2021) introduce the benchmark that provides the NFCorpus and SciFact splits used here. [*BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models*](https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/65b9eea6e1cc6bb9f0cd2a47751a186f-Abstract-round2.html).
+The project follows the setwise prompting method and four-way comparison in [1]. The two pointwise variants use yes/no relevance scoring [2] and query likelihood [3]. The pairwise method compares two passages [4], while the listwise method generates a relevance-ordered sequence of passage identifiers [5]. The NFCorpus and SciFact test splits come from BEIR [6].
+
+[1] S. Zhuang, H. Zhuang, B. Koopman, and G. Zuccon, “A setwise approach for effective and highly efficient zero-shot ranking with large language models,” in *Proc. 47th Int. ACM SIGIR Conf. Res. Develop. Inf. Retrieval*, Washington, DC, USA, 2024, pp. 38–47, doi: [10.1145/3626772.3657813](https://doi.org/10.1145/3626772.3657813).
+
+[2] R. Nogueira, Z. Jiang, R. Pradeep, and J. Lin, “Document ranking with a pretrained sequence-to-sequence model,” in *Findings Assoc. Comput. Linguistics: EMNLP*, 2020, pp. 708–718, doi: [10.18653/v1/2020.findings-emnlp.63](https://doi.org/10.18653/v1/2020.findings-emnlp.63).
+
+[3] S. Zhuang, B. Liu, B. Koopman, and G. Zuccon, “Open-source large language models are strong zero-shot query likelihood models for document ranking,” in *Findings Assoc. Comput. Linguistics: EMNLP*, Singapore, 2023, pp. 8807–8817, doi: [10.18653/v1/2023.findings-emnlp.590](https://doi.org/10.18653/v1/2023.findings-emnlp.590).
+
+[4] Z. Qin et al., “Large language models are effective text rankers with pairwise ranking prompting,” in *Findings Assoc. Comput. Linguistics: NAACL*, Mexico City, Mexico, 2024, pp. 1504–1518, doi: [10.18653/v1/2024.findings-naacl.97](https://doi.org/10.18653/v1/2024.findings-naacl.97).
+
+[5] W. Sun et al., “Is ChatGPT good at search? Investigating large language models as re-ranking agents,” in *Proc. Conf. Empirical Methods Natural Language Process. (EMNLP)*, Singapore, 2023, pp. 14918–14937, doi: [10.18653/v1/2023.emnlp-main.923](https://doi.org/10.18653/v1/2023.emnlp-main.923).
+
+[6] N. Thakur, N. Reimers, A. Rücklé, A. Srivastava, and I. Gurevych, “BEIR: A heterogeneous benchmark for zero-shot evaluation of information retrieval models,” in *Proc. NeurIPS Datasets Benchmarks Track*, vol. 1, 2021. [Online]. Available: [NeurIPS proceedings](https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/65b9eea6e1cc6bb9f0cd2a47751a186f-Abstract-round2.html)
+
+The course archive includes the [arXiv version of the source paper](https://arxiv.org/abs/2310.09497v2).
 
 ## Dataset links
 
