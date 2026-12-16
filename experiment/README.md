@@ -31,6 +31,18 @@ Read nDCG and MAP by collection and rank cutoff. Some alternative orderings appe
 
 Archived ranking metrics for NFCorpus and SciFact · archived submission, page 30.
 
+### A matched reranking comparison at cutoff ten
+
+![Mean nDCG at ten for manual BM25, pointwise yes/no and pointwise QLM on NFCorpus and SciFact](pointwise-bm25-ndcg.png)
+
+| Saved ranking | NFCorpus nDCG@10 | SciFact nDCG@10 |
+| --- | ---: | ---: |
+| Manual BM25 | 0.2831 | 0.7311 |
+| Pointwise yes/no over the top ten | 0.2999 | 0.7066 |
+| Pointwise QLM over the top ten | 0.3122 | 0.7430 |
+
+These values come from the BM25 evaluation and the subsequent top-ten pointwise evaluation cells. The notebook samples 25 queries per collection using seed 42. At cutoff ten, the manual BM25 row provides the original order of the same shortlist. The yes/no scorer estimates relevance directly. The query-likelihood (QLM) variant scores the query conditioned on a candidate. The QLM ordering improves nDCG@10 on both samples, while yes/no improves NFCorpus and drops on SciFact. P@10 stays fixed at 0.2120 and 0.0880 respectively for all three rows because each ranking retains the same ten documents. Comparisons across the full benchmark would require a larger run.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
