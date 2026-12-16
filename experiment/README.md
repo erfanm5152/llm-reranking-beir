@@ -47,7 +47,7 @@ These values come from the BM25 evaluation and the subsequent top-ten pointwise 
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
-Python, PyTorch, transformers, beir, rank-bm25. The notebook obtains the NFcorpus and SciFact BEIR splits. The [reference llm-rankers project](https://github.com/ielab/llm-rankers) is credited; the submitted notebook and report document the course experiments.
+Python, PyTorch, transformers, beir, rank-bm25. The notebook obtains the NFcorpus and SciFact BEIR splits. The [llm-rankers project](https://github.com/ielab/llm-rankers) is the reference codebase. See the [primary references](../README.md#primary-references) for the papers behind the methods and benchmark.
 
 ## Data access
 
